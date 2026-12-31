@@ -1,19 +1,56 @@
 [
-  { "name": "News", "url": "https://news.heidari.ca", "secure": false },
-  { "name": "Server", "url": "https://server.heidari.ca", "secure": false },
-  { "name": "Cards", "url": "https://cards.heidari.ca", "secure": false },
-  { "name": "Videos", "url": "https://videos.heidari.ca", "secure": false },
-  { "name": "Tests", "url": "https://tests.heidari.ca", "secure": false },
+  {
+    "name": "News",
+    "url": "https://news.heidari.ca",
+    "icon": "/link-icons/news.svg",
+    "secure": false
+  },
+  {
+    "name": "Server",
+    "url": "https://server.heidari.ca",
+    "icon": "/link-icons/server.svg",
+    "secure": false
+  },
+  {
+    "name": "Cards",
+    "url": "https://cards.heidari.ca",
+    "icon": "/link-icons/cards.svg",
+    "secure": false
+  },
+  {
+    "name": "Videos",
+    "url": "https://videos.heidari.ca",
+    "icon": "/link-icons/videos.svg",
+    "secure": false
+  },
+  {
+    "name": "Tests",
+    "url": "https://tests.heidari.ca",
+    "icon": "/link-icons/tests.svg",
+    "secure": false
+  },
   {
     "name": "Investment",
     "url": "https://investment.heidari.ca",
+    "icon": "/link-icons/investment.svg",
     "secure": false
   },
-  { "name": "Voice", "url": "https://voice.heidari.ca", "secure": true },
+  {
+    "name": "Voice",
+    "url": "https://voice.heidari.ca",
+    "icon": "/link-icons/voice.svg",
+    "secure": true
+  },
   {
     "name": "Audio Books",
     "url": "https://audio-books.heidari.ca",
+    "icon": "/link-icons/audio-books.svg",
     "secure": true
   },
-  { "name": "Doggies", "url": "https://doggies.heidari.ca", "secure": true }
+  {
+    "name": "Doggies",
+    "url": "https://doggies.heidari.ca",
+    "icon": "/link-icons/doggies.svg",
+    "secure": true
+  }
 ]
