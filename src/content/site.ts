@@ -38,6 +38,10 @@ export const site = {
       title: "Writing",
       lead: "Notes on building software — architecture, databases, and the parts that only show up in production.",
     },
+    links: {
+      title: "Links",
+      lead: "Everything running on heidari.ca. Protected sites need a sign-in.",
+    },
     contact: {
       title: "Have something to build?",
       lead: "I am open to full-stack contract and full-time work. The fastest way to reach me is email.",
