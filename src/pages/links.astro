@@ -1,0 +1,60 @@
+---
+import ArrowUpRightIcon from "@/components/icons/ArrowUpRightIcon.astro";
+import LockIcon from "@/components/icons/LockIcon.astro";
+import SmartLink from "@/components/SmartLink.astro";
+import { links } from "@/content/links";
+import { site } from "@/content/site";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import styles from "@/styles/links.module.css";
+
+const { title, lead } = site.sections.links;
+
+const groups = [
+  {
+    id: "public",
+    heading: "Public",
+    Icon: ArrowUpRightIcon,
+    items: links.filter(({ secure }) => !secure),
+  },
+  {
+    id: "protected",
+    heading: "Protected",
+    Icon: LockIcon,
+    items: links.filter(({ secure }) => secure),
+  },
+];
+---
+
+<BaseLayout title={title} description={lead}>
+  <div class={styles.main}>
+    <header class={styles.head}>
+      <h1 class={styles.title}>{title}</h1>
+      <p class={styles.lead}>{lead}</p>
+    </header>
+
+    {
+      groups.map(({ id, heading, Icon, items }) =>
+        items.length > 0 ? (
+          <section class={styles.group} aria-labelledby={id}>
+            <h2 id={id} class={styles.groupTitle}>
+              {heading}
+            </h2>
+            <ul class={styles.list} role="list">
+              {items.map(({ name, url }) => (
+                <li>
+                  <SmartLink class={styles.item} href={url}>
+                    <span>
+                      <span class={styles.name}>{name}</span>
+                      <span class={styles.host}>{new URL(url).host}</span>
+                    </span>
+                    <Icon class={styles.icon} width={18} height={18} />
+                  </SmartLink>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null,
+      )
+    }
+  </div>
+</BaseLayout>
