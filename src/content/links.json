@@ -4,6 +4,11 @@
   { "name": "Cards", "url": "https://cards.heidari.ca", "secure": false },
   { "name": "Videos", "url": "https://videos.heidari.ca", "secure": false },
   { "name": "Tests", "url": "https://tests.heidari.ca", "secure": false },
+  {
+    "name": "Investment",
+    "url": "https://investment.heidari.ca",
+    "secure": false
+  },
   { "name": "Voice", "url": "https://voice.heidari.ca", "secure": true },
   {
     "name": "Audio Books",
